@@ -1,3 +1,6 @@
+![POC](https://github.com/amitsdalal/install-chrome-win/raw/master/Screenshot%20from%202019-10-29%2019-17-21.png)
+
+
 Welcome to the install-chrome-win wiki!
 
 This Script is written for Installing the Chrome browser using PowerShell as the new Windows OS asks for a lot to download Chrome using Internet Explorer and Duh :P who likes IE at this day.
